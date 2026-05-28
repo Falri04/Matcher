@@ -1,0 +1,14 @@
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.AssemblyInfoInputs.cache
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.AssemblyInfo.cs
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.csproj.CoreCompileInputs.cache
+C:\Users\fabia\source\repos\Matcher\Matcher\bin\Debug\net10.0\Matcher.exe
+C:\Users\fabia\source\repos\Matcher\Matcher\bin\Debug\net10.0\Matcher.deps.json
+C:\Users\fabia\source\repos\Matcher\Matcher\bin\Debug\net10.0\Matcher.runtimeconfig.json
+C:\Users\fabia\source\repos\Matcher\Matcher\bin\Debug\net10.0\Matcher.dll
+C:\Users\fabia\source\repos\Matcher\Matcher\bin\Debug\net10.0\Matcher.pdb
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.dll
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\refint\Matcher.dll
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.pdb
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\Matcher.genruntimeconfig.cache
+C:\Users\fabia\source\repos\Matcher\Matcher\obj\Debug\net10.0\ref\Matcher.dll
